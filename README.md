@@ -12,7 +12,3 @@ Repositori ini berisi pengerjaan **Lembar Kerja Pengayaan Mandiri (Job Sheet)** 
 3. **Tahap 3 — Analisis Distribusi & Perbandingan Fitur:** Pengecekan keseimbangan kelas (`value_counts()`) dan perbandingan `mean` serta `median` antar-kelas menggunakan `groupby('price_range')`.
 4. **Tahap 4 — Visualisasi Data & Data Storytelling:** Menyajikan 6 grafik utama (Bar Chart distribusi kelas, Histogram + KDE, Boxplot antar-kelas, Scatter Plot `ram` vs `battery_power`, Heatmap matriks korelasi, dan Multi-panel Bar Chart rata-rata fitur) beserta kesimpulan utama.
 5. **Tahap 5 — Eksplorasi Mandiri Machine Learning (`Scikit-Learn`):** Pembagian data `train_test_split` 80:20 (`stratify=y`), pelatihan dan perbandingan 4 model klasifikasi (`SVC Linear`, `RandomForestClassifier`, `DecisionTreeClassifier`, `KNeighborsClassifier`) dalam `Pipeline`, evaluasi `Classification Report`, `Confusion Matrix`, dan `Feature Importance`.
-
-## Catatan Sebelum Pengumpulan
-- Lengkapi **Nama Lengkap**, **No. Absen**, dan **Kelas** pada sel Markdown pertama di notebook, serta sesuaikan nama file menjadi `Pengayaan_KKA_[Kelas]_[NamaLengkap].ipynb`.
-- Untuk mencetak (Print) dari Google Colab, buka notebook di Google Colab lalu pilih **File -> Print** (atau **Ctrl+P -> Save as PDF**) dan pastikan seluruh kode, output tabel, serta grafik tampil jelas.
